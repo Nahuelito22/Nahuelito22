@@ -2,7 +2,7 @@
 
 I take products **from data to production**: I design the model, turn it into software and ship it. Based in Tupungato, Mendoza, Argentina, working remotely.
 
-**Now:** technical lead at [Dialogy LLC](https://www.dialogy.info/) (USA), a mobile wellbeing app with an AI assistant.
+**Now:** technical lead at [Dialogy LLC](https://www.dialogy.info/) (USA), a mobile wellbeing app with an AI assistant; software developer at Empujón Educativo, an edtech in Mendoza; and CTO of Trazza, a skills passport for juniors.
 
 [Portfolio](https://www.nahuelghilardi.com.ar/en/) · [LinkedIn](https://www.linkedin.com/in/nahuel-ghilardi/) · [Email](mailto:matiasghilardisalinas@gmail.com)
 
@@ -13,7 +13,9 @@ I take products **from data to production**: I design the model, turn it into so
 | When | Where | What |
 |---|---|---|
 | 2026 — now | **Dialogy LLC** · USA | Freelance technical lead: backend, in-app payments and app store publishing. |
-| 2025 — 2026 | **AstroFit** | Co-founded and built a gym management SaaS. In 2026 I transferred the system, adapted, to Gimnasio Gemza; the brand remains mine. Supporting them until December. |
+| 2026 — now | **Empujón Educativo** · Mendoza | Software developer at an edtech that uses AI to understand how each student learns. Backend, infrastructure and requirements gathering. |
+| 2026 — now | **Trazza** | CTO. A skills passport for juniors and interns, validated by the people who saw them work. Part of the UNCuyo incubator. |
+| 2026 | **AstroFit** | Co-founded and built a gym management SaaS. In 2026 I transferred the system, adapted, to Gimnasio Gemza; the brand remains mine. I supported them through the end of 2026. |
 | 2026 | **Hackathon EduTech Mendoza** | Organiser and platform developer. Built the event platform: +300 sign-ups, 150 participants, +40 mentors and judges. |
 
 ### Case studies
@@ -58,9 +60,11 @@ Told from problem to result on my portfolio: [AstroFit](https://www.nahuelghilar
 
 Llevo productos **del dato a producción**: diseño el modelo, lo convierto en software y lo pongo en marcha. Soy de Tupungato, Mendoza, y trabajo de forma remota.
 
-**Hoy:** responsable técnico en [Dialogy LLC](https://www.dialogy.info/) (EE.UU.), una app móvil de bienestar emocional con asistente de IA.
+**Hoy:** responsable técnico en [Dialogy LLC](https://www.dialogy.info/) (EE.UU.), una app móvil de bienestar emocional con asistente de IA; desarrollador en Empujón Educativo, una edtech de Mendoza; y CTO de Trazza, un pasaporte de competencias para juniors.
 
-- **AstroFit:** cofundé y desarrollé un SaaS de gestión de gimnasios; en 2026 traspasé el sistema, adaptado, a Gimnasio Gemza (la marca sigue siendo mía).
+- **Empujón Educativo:** backend, infraestructura y relevamiento de requerimientos en una edtech que usa IA para entender cómo aprende cada estudiante.
+- **Trazza:** CTO; habilidades validadas por quienes te vieron trabajar. Parte de la incubadora de la UNCuyo.
+- **AstroFit:** cofundé y desarrollé un SaaS de gestión de gimnasios; en 2026 traspasé el sistema, adaptado, a Gimnasio Gemza (la marca sigue siendo mía) y los acompañé con soporte hasta fin de 2026.
 - **Hackathon EduTech Mendoza:** organizador; desarrollé la plataforma del evento (+300 inscriptos).
 - **Nimbus AI:** sistema de alerta temprana de granizo para Mendoza.
 
